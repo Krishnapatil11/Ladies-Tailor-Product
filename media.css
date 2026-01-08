@@ -1,0 +1,33 @@
+/* ============================= */
+/* MEDIA QUERIES FOR RESPONSIVE */
+/* ============================= */
+
+/* Tablets */
+@media (max-width: 991px) {
+  .brand-name {
+    font-size: 18px;
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 576px) {
+  .logo-img {
+    height: 32px;
+  }
+
+  .login-success-btn {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .nav-link {
+    font-size: 16px;
+  }
+}
+
+/* Very small devices */
+@media (max-width: 400px) {
+  .brand-name {
+    display: none; /* hide text, show only logo */
+  }
+}

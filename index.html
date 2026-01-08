@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Responsive Header</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="media.css">
+</head>
+<body>
+
+ <nav class="navbar custom-header">
+  <div class="container-fluid">
+
+    <!-- Logo -->
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="logo.png" class="logo-img">
+      <span class="brand-name ms-2"> शिलाई वाली</span>
+    </a>
+
+    <!-- Mobile Toggle -->
+    <button class="btn btn-outline-light d-lg-none ms-auto" 
+            type="button" 
+            data-bs-toggle="offcanvas" 
+            data-bs-target="#mobileMenu" 
+            aria-controls="mobileMenu">
+      ☰ Menu
+    </button>
+
+    <!-- Desktop menu -->
+    <div class="d-none d-lg-flex align-items-center">
+      <ul class="navbar-nav flex-row me-4">
+        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Pattern</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Designs</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Section</a></li>
+      </ul>
+
+      <button class="btn login-success-btn">Login</button>
+    </div>
+
+  </div>
+</nav>
+
+
+
+<!-- Offcanvas -->
+<div class="offcanvas offcanvas-end" id="mobileMenu">
+  <div class="offcanvas-header">
+    <h5>Menu</h5>
+    <button class="btn-close" data-bs-dismiss="offcanvas"></button>
+  </div>
+  <div class="offcanvas-body">
+    <a class="nav-link" href="#">Home</a>
+    <a class="nav-link" href="#">Pattern</a>
+    <a class="nav-link" href="#">Designs</a>
+    <a class="nav-link" href="#">Section</a>
+    <hr>
+    <button class="btn login-success-btn w-100">Login Successful</button>
+  </div>
+</div>
+
+ 
+
+<!-- SECTION (starts immediately after header) -->
+<section class="tailor-section">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- Left -->
+      <div class="col-lg-6 col-md-6 col-12 ">
+        <h2 class="section-title">शिलाई वाली</h2>
+        <p class="section-text"><b> 
+          शिलाई वाली म्हणजे प्रत्येक स्त्रीसाठी विश्वासाची जागा.  
+          आमच्या येथे महिलांसाठी खास ब्लाउज, ड्रेस, कुर्ती, पेटीकोट आणि  
+          पारंपरिक कपड्यांची अचूक मापात शिवण केली जाते.  
+        </p>
+        <p class="section-text">
+          अनुभवसंपन्न टेलर, उत्तम दर्जाचे काम आणि वेळेवर डिलिव्हरी  
+          ही आमची ओळख आहे. तुमच्या आवडीनुसार डिझाईन, फिटिंग  
+          आणि फॅब्रिक सल्ला आम्ही आनंदाने देतो.
+        </p></b>
+      </div>
+
+      <!-- Right -->
+      <div class="col-lg-6 col-md-6 col-12 text-center">
+        <img src="s1-col6.png"
+             class="img-fluid tailor-img">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+ 
+
+ 
+<section class="art-section py-5">
+  <div class="container">
+
+    <!-- Section Title -->
+    <h2 
+  class="text-center mb-5"
+  style="
+    font-size: 38px;
+    font-weight: 800;
+    color: #0f172a;
+    letter-spacing: 2px;
+    position: relative;
+    display: inline-block;
+    animation: fadeSlide 1.2s ease-out;
+  "
+>
+  कलाकृती
+</h2>
+
+<!-- Inline Animation Style -->
+<style>
+@keyframes fadeSlide {
+  0% {
+    opacity: 0;
+    transform: translateY(30px) scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+</style>
+
+
+    <!-- ROW 1 -->
+    <div class="row g-4">
+      <!-- Card 1 -->
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <div class="art-card">
+          <img src="i1.jpg" class="art-img" alt="">
+          <div class="art-body">
+            <h6>डिझाईन १</h6>
+            <p>सुंदर आणि आकर्षक ड्रेस डिझाईन.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <div class="art-card">
+          <img src="i2.jpg" class="art-img" alt="">
+          <div class="art-body">
+            <h6>डिझाईन २</h6>
+            <p>आधुनिक स्टाईल मधील शिवणकाम.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <div class="art-card">
+          <img src="i4.jpg" class="art-img" alt="">
+          <div class="art-body">
+            <h6>डिझाईन ३</h6>
+            <p>पारंपरिक आणि क्लासिक लुक.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <div class="art-card">
+          <img src="i5.jpg" class="art-img" alt="">
+          <div class="art-body">
+            <h6>डिझाईन ४</h6>
+            <p>फॅशन ट्रेंड नुसार तयार केलेले.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ROW 2 -->
+    <div class="row g-4 mt-2">
+      <!-- repeat same structure -->
+      <!-- You can duplicate these cards for more rows -->
+      <!-- I am giving 4 more cards -->
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <div class="art-card">
+          <img src="i6.jpg" class="art-img">
+          <div class="art-body">
+            <h6>डिझाईन ५</h6>
+            <p>खास महिलांसाठी डिझाईन केलेले.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <div class="art-card">
+          <img src="i7.jpg" class="art-img">
+          <div class="art-body">
+            <h6>डिझाईन ६</h6>
+            <p>आरामदायक आणि स्टायलिश.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <div class="art-card">
+          <img src="i8.jpg" class="art-img">
+          <div class="art-body">
+            <h6>डिझाईन ७</h6>
+            <p>नवीन फॅशन ट्रेंड वर आधारित.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <div class="art-card">
+          <img src="i9.jpg" class="art-img">
+          <div class="art-body">
+            <h6>डिझाईन ८</h6>
+            <p>प्रीमियम फिनिशिंगसह.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ROW 3 -->
+    <div class="row g-4 mt-2">
+      <!-- Cards 9–12 -->
+      <div class="col-lg-3 col-md-6 col-sm-12"><div class="art-card"><img src="i10.jpg" class="art-img"><div class="art-body"><h6>डिझाईन ९</h6><p>विशेष कार्यक्रमांसाठी.</p></div></div></div>
+      <div class="col-lg-3 col-md-6 col-sm-12"><div class="art-card"><img src="i11.jpg" class="art-img"><div class="art-body"><h6>डिझाईन १०</h6><p>स्टायलिश आणि आकर्षक.</p></div></div></div>
+      <div class="col-lg-3 col-md-6 col-sm-12"><div class="art-card"><img src="i12.jpg" class="art-img"><div class="art-body"><h6>डिझाईन ११</h6><p>नाजूक कामाचे डिझाईन.</p></div></div></div>
+      <div class="col-lg-3 col-md-6 col-sm-12"><div class="art-card"><img src="i13.jpg" class="art-img"><div class="art-body"><h6>डिझाईन १२</h6><p>क्लासिक आणि एलिगंट.</p></div></div></div>
+    </div>
+
+    <!-- ROW 4 -->
+    <div class="row g-4 mt-2">
+      <!-- Cards 13–16 -->
+      <div class="col-lg-3 col-md-6 col-sm-12"><div class="art-card"><img src="i14.jpg" class="art-img"><div class="art-body"><h6>डिझाईन १३</h6><p>दररोज वापरण्यासाठी.</p></div></div></div>
+      <div class="col-lg-3 col-md-6 col-sm-12"><div class="art-card"><img src="i15.jpg" class="art-img"><div class="art-body"><h6>डिझाईन १४</h6><p>साधं पण सुंदर.</p></div></div></div>
+      <div class="col-lg-3 col-md-6 col-sm-12"><div class="art-card"><img src="i3.jpg" class="art-img"><div class="art-body"><h6>डिझाईन १५</h6><p>फॅशनप्रेमींसाठी खास.</p></div></div></div>
+      <div class="col-lg-3 col-md-6 col-sm-12"><div class="art-card"><img src="i16.jpg" class="art-img"><div class="art-body"><h6>डिझाईन १६</h6><p>ट्रेंडी आणि आधुनिक.</p></div></div></div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ================= WOMEN DIRECTORY SECTION ================= -->
+<section class="women-directory py-5" style="background: #fdf2f8;">
+  <div class="container">
+
+    <!-- Section Title -->
+    <h2 class="text-center mb-5" style="
+        font-size: 36px;
+        font-weight: 700;
+        color: #9d174d;
+        letter-spacing: 1px;
+    ">
+      महिला संपर्क कार्ड
+    </h2>
+
+    <!-- ROW 1 -->
+    <div class="row g-4">
+      <!-- Card 1 -->
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <div class="women-card text-center p-3" style="
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 8px 20px rgba(236,72,153,0.2);
+        ">
+          <img src="woman1.jpg" class="img-fluid rounded-circle mb-3" style="width:120px; height:120px; object-fit: cover;">
+          <h5 style="color:#701a75; font-weight:600;">स्मिता पाटील</h5>
+          <p style="color:#9d174d; margin:2px;">📞 +91 98765 43210</p>
+          <p style="color:#701a75; font-size:14px;">पत्ता: महिला बाजार, पुणे</p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <div class="women-card text-center p-3" style="
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 8px 20px rgba(236,72,153,0.2);
+        ">
+          <img src="woman2.jpg" class="img-fluid rounded-circle mb-3" style="width:120px; height:120px; object-fit: cover;">
+          <h5 style="color:#701a75; font-weight:600;">संगीता देशमुख</h5>
+          <p style="color:#9d174d; margin:2px;">📞 +91 91234 56789</p>
+          <p style="color:#701a75; font-size:14px;">पत्ता: वडाळा, मुंबई</p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <div class="women-card text-center p-3" style="
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 8px 20px rgba(236,72,153,0.2);
+        ">
+          <img src="woman3.jpg" class="img-fluid rounded-circle mb-3" style="width:120px; height:120px; object-fit: cover;">
+          <h5 style="color:#701a75; font-weight:600;">कविता जोशी</h5>
+          <p style="color:#9d174d; margin:2px;">📞 +91 99887 66554</p>
+          <p style="color:#701a75; font-size:14px;">पत्ता: कोल्हापूर</p>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <div class="women-card text-center p-3" style="
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 8px 20px rgba(236,72,153,0.2);
+        ">
+          <img src="woman4.jpg" class="img-fluid rounded-circle mb-3" style="width:120px; height:120px; object-fit: cover;">
+          <h5 style="color:#701a75; font-weight:600;">नेहा शिंदे</h5>
+          <p style="color:#9d174d; margin:2px;">📞 +91 97654 32109</p>
+          <p style="color:#701a75; font-size:14px;">पत्ता: नागपूर</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ROW 2 -->
+    <div class="row g-4 mt-3">
+      <!-- Card 5 -->
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <div class="women-card text-center p-3" style="
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 8px 20px rgba(236,72,153,0.2);
+        ">
+          <img src="woman5.jpg" class="img-fluid rounded-circle mb-3" style="width:120px; height:120px; object-fit: cover;">
+          <h5 style="color:#701a75; font-weight:600;">पूनम काळे</h5>
+          <p style="color:#9d174d; margin:2px;">📞 +91 98765 12345</p>
+          <p style="color:#701a75; font-size:14px;">पत्ता: सांगली</p>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <div class="women-card text-center p-3" style="
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 8px 20px rgba(236,72,153,0.2);
+        ">
+          <img src="woman6.jpg" class="img-fluid rounded-circle mb-3" style="width:120px; height:120px; object-fit: cover;">
+          <h5 style="color:#701a75; font-weight:600;">रम्या देशपांडे</h5>
+          <p style="color:#9d174d; margin:2px;">📞 +91 91234 98765</p>
+          <p style="color:#701a75; font-size:14px;">पत्ता: ठाणे</p>
+        </div>
+      </div>
+
+      <!-- Card 7 -->
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <div class="women-card text-center p-3" style="
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 8px 20px rgba(236,72,153,0.2);
+        ">
+          <img src="woman7.jpg" class="img-fluid rounded-circle mb-3" style="width:120px; height:120px; object-fit: cover;">
+          <h5 style="color:#701a75; font-weight:600;">स्नेहा पाटील</h5>
+          <p style="color:#9d174d; margin:2px;">📞 +91 99876 54321</p>
+          <p style="color:#701a75; font-size:14px;">पत्ता: नागपूर</p>
+        </div>
+      </div>
+
+      <!-- Card 8 -->
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <div class="women-card text-center p-3" style="
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 8px 20px rgba(236,72,153,0.2);
+        ">
+          <img src="woman8.jpg" class="img-fluid rounded-circle mb-3" style="width:120px; height:120px; object-fit: cover;">
+          <h5 style="color:#701a75; font-weight:600;">माया जोशी</h5>
+          <p style="color:#9d174d; margin:2px;">📞 +91 97654 98765</p>
+          <p style="color:#701a75; font-size:14px;">पत्ता: पुणे</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ================= VIDEO SECTION ================= -->
+<section class="video-section py-5" style="background: #fff1f2;">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- LEFT: VIDEO -->
+      <div class="col-lg-8 col-md-12 mb-4 mb-lg-0">
+        <div class="video-frame" style="
+            border: 6px solid #ec4899; 
+            border-radius: 16px; 
+            overflow: hidden; 
+            box-shadow: 0 12px 30px rgba(236,72,153,0.25);
+        ">
+          <video width="100%" controls>
+            <source src="video.mp4" type="video/mp4">
+            तुमचा ब्राउझर व्हिडिओ प्ले समर्थन करत नाही.
+          </video>
+        </div>
+      </div>
+
+      <!-- RIGHT: MARATHI CONTENT -->
+      <div class="col-lg-4 col-md-12">
+        <h3 style="color: #9d174d; font-weight: 700; margin-bottom: 15px;">व्हिडिओ बद्दल माहिती</h3>
+        <p style="font-size: 16px; color: #701a75; line-height: 1.6;">
+          हा व्हिडिओ शिलाई व शिकवणी याबद्दल आहे.  
+          येथे तुम्हाला **महिलांसाठी ब्लाउज, ड्रेस, कुर्ती** यांचे 
+          नमुने आणि **शिवणकामाच्या टिप्स** पाहायला मिळतील.  
+          प्रत्येक व्हिडिओमध्ये **आधुनिक आणि पारंपरिक डिझाईन्स** दाखवले आहेत.  
+        </p>
+        <p style="font-size: 15px; color: #4a044e;">
+          आम्ही तुम्हाला व्हिडिओ पाहून तुमच्या प्रोजेक्टसाठी प्रेरणा घेण्याची संधी देतो.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<footer class="main-footer">
+  <div class="container">
+    <div class="row">
+
+      <!-- LEFT SIDE : INFO -->
+      <div class="col-lg-7 col-md-12 footer-left">
+        <h3 class="footer-title">शिलाई वाली</h3>
+
+        <p class="footer-text">
+          महिलांसाठी खास शिवणकाम सेवा. दर्जेदार काम, सुंदर डिझाईन आणि 
+          वेळेवर डिलिव्हरी ही आमची ओळख आहे.
+        </p>
+
+        <p class="footer-address">
+          📍 पत्ता: मुख्य रोड, महिला बाजाराजवळ, महाराष्ट्र
+        </p>
+
+        <!-- Contact -->
+        <div class="footer-contact">
+          <!-- Call SVG -->
+          <span class="call-icon">
+            <svg width="22" height="22" fill="white" viewBox="0 0 24 24">
+              <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2
+              a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57
+              a1 1 0 011 1V20a1 1 0 01-1 1
+              C10.07 21 3 13.93 3 5
+              a1 1 0 011-1h3.5a1 1 0 011 1
+              c0 1.25.2 2.46.57 3.59
+              a1 1 0 01-.25 1.01l-2.2 2.19z"/>
+            </svg>
+          </span>
+          <span class="footer-phone">+91 98765 43210</span>
+        </div>
+
+        <!-- Social Icons -->
+        <div class="footer-social">
+          <a href="#" class="social-btn insta">Instagram</a>
+          <a href="#" class="social-btn fb">Facebook</a>
+          <a href="#" class="social-btn yt">YouTube</a>
+        </div>
+      </div>
+
+      <!-- RIGHT SIDE : FEEDBACK FORM -->
+      <div class="col-lg-5 col-md-12 footer-right">
+        <h5 class="form-title">आपला अभिप्राय द्या</h5>
+
+        <form>
+          <input type="text" placeholder="तुमचे नाव" required>
+          <input type="number" placeholder="वय" required>
+          <textarea rows="3" placeholder="तुमचा अभिप्राय"></textarea>
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+
+    </div>
+
+    <!-- BOTTOM LINE -->
+    <div class="footer-bottom">
+      <p>
+        © 2026 All rights reserved to <strong>शिलाई वाली.com</strong> |  
+        Design by <strong>Mahesh Patil Patil</strong>
+      </p>
+    </div>
+  </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
